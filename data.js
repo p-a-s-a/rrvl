@@ -60,15 +60,15 @@ window.RENRIVAL_DATA = {
         "A monumental tiered megastructure suspended over a silent tidal basin. Weathered titanium decks and faint industrial beacons evoke an abandoned horizon of post-human scale."
     },
     {
-      id: "glass-refraction",
-      title: "Obsidian Refraction",
+      id: "nocturne-study",
+      title: "Nocturne Horizon",
       category: "Light & Matter",
       ratio: "portrait",
       layout: "narrow",
       selected: true,
-      image: "assets/glass-refraction.jpg",
+      image: "assets/nocturne-study.jpg",
       description:
-        "A vertical smoked-glass prism standing alone in a darkened exhibition void, fracturing a single overhead beam of warm champagne light into quiet caustic geometry."
+        "Dense nocturnal layers of charcoal and deep obsidian broken by a solitary streak of warm ochre—exploring the thin luminous boundary where darkness yields to dusk."
     },
     {
       id: "brutalist-monolith",
@@ -104,15 +104,15 @@ window.RENRIVAL_DATA = {
         "Afternoon sunlight cuts a razor-sharp diagonal across raw board-formed concrete walls and stairways—a meditation on geometry, silence, and the fleeting choreography of daylight."
     },
     {
-      id: "nocturne-study",
-      title: "Nocturne Horizon",
+      id: "glass-refraction",
+      title: "Obsidian Refraction",
       category: "Light & Matter",
       ratio: "portrait",
       layout: "third",
       selected: true,
-      image: "assets/nocturne-study.jpg",
+      image: "assets/glass-refraction.jpg",
       description:
-        "Dense nocturnal layers of charcoal and deep obsidian broken by a solitary streak of warm ochre—exploring the thin luminous boundary where darkness yields to dusk."
+        "A vertical smoked-glass prism standing alone in a darkened exhibition void, fracturing a single overhead beam of warm champagne light into quiet caustic geometry."
     },
     {
       id: "echo-vessel",

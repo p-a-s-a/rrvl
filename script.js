@@ -223,10 +223,10 @@
     const selectedGrid = document.getElementById("selected-works-grid");
     if (selectedGrid) {
       const selectedPlan = [
-        { id: "glass-refraction", layout: "narrow" },
+        { id: "nocturne-study", layout: "narrow" },
         { id: "silent-monolith", layout: "wide" },
         { id: "dystopian-spire", layout: "wide" },
-        { id: "nocturne-study", layout: "narrow" }
+        { id: "glass-refraction", layout: "narrow" }
       ];
       const selectedWorks = selectedPlan
         .map((entry) => {
