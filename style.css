@@ -420,7 +420,7 @@ button {
 .hero-showcase {
   position: relative;
   width: 100%;
-  max-width: 560px;
+  max-width: 610px;
   justify-self: end;
 }
 
@@ -472,7 +472,7 @@ button {
 .hero-stage-media {
   position: relative;
   width: 100%;
-  height: clamp(360px, 60svh, 580px);
+  aspect-ratio: 4 / 3;
   overflow: hidden;
   background-color: #09090c;
 }
@@ -717,16 +717,11 @@ button {
 /* ==========================================================================
    Gallery Grid (Home Selected 2-col & Full Gallery 12-col Asymmetric)
    ========================================================================== */
-.selected-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 2.25rem 2rem;
-}
-
+.selected-grid,
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
-  gap: 2.75rem 2rem;
+  gap: 3rem 2.25rem;
   align-items: start;
 }
 
@@ -736,10 +731,6 @@ button {
   display: flex;
   flex-direction: column;
   min-width: 0;
-}
-
-.selected-grid .art-card {
-  grid-column: auto;
 }
 
 .art-card.span-wide {
@@ -754,16 +745,12 @@ button {
   grid-column: span 4;
 }
 
-.gallery-grid .art-card.span-third .art-image-wrap img {
-  aspect-ratio: 4 / 3;
-}
-
 .art-frame {
   position: relative;
-  padding: 0.7rem;
-  background: linear-gradient(155deg, #141419 0%, #0b0b0e 100%);
+  padding: 0.85rem;
+  background: linear-gradient(155deg, #16161b 0%, #0d0d10 100%);
   border: 1px solid var(--border-subtle);
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.52);
   overflow: hidden;
   transition: border-color 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
 }
@@ -801,21 +788,25 @@ button {
 
 .art-image-wrap img {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   transition: transform 0.75s var(--ease-out), filter 0.45s var(--ease-out);
 }
 
-.gallery-grid .art-card[data-ratio="portrait"] .art-image-wrap img {
+.art-card[data-ratio="portrait"] .art-image-wrap img {
   aspect-ratio: 3 / 4;
 }
 
-.gallery-grid .art-card[data-ratio="square"] .art-image-wrap img {
+.art-card[data-ratio="square"] .art-image-wrap img {
   aspect-ratio: 1 / 1;
 }
 
-.gallery-grid .art-card[data-ratio="landscape"] .art-image-wrap img {
-  aspect-ratio: 16 / 10;
+.art-card[data-ratio="landscape"] .art-image-wrap img {
+  aspect-ratio: 4 / 3;
+}
+
+.art-card.span-third .art-image-wrap img {
+  aspect-ratio: 4 / 3;
 }
 
 .art-card:hover .art-frame {

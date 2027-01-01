@@ -20,7 +20,9 @@
     heroIndex: 0
   };
 
-  const heroArtworks = DATA.artworks.filter((a) => a.hero);
+  const heroArtworks = DATA.artworks
+    .filter((a) => a.hero)
+    .sort((a, b) => (a.heroOrder || 99) - (b.heroOrder || 99));
 
   // Shared elements
   const header = document.getElementById("site-header");
@@ -217,14 +219,22 @@
       }
     }
 
-    // Selected Works: exact 4 curated photos (Obsidian, Nocturne Horizon, Diagonal Atrium, Liminal), image-only
+    // Selected Works: 4 curated image-only pieces in 5+7 / 7+5 asymmetric museum rhythm
     const selectedGrid = document.getElementById("selected-works-grid");
     if (selectedGrid) {
-      const selectedOrder = ["glass-refraction", "nocturne-study", "silent-monolith", "liminal-aperture"];
-      const selectedWorks = selectedOrder
-        .map((id) => DATA.artworks.find((a) => a.id === id))
+      const selectedPlan = [
+        { id: "glass-refraction", layout: "narrow" },
+        { id: "silent-monolith", layout: "wide" },
+        { id: "dystopian-spire", layout: "wide" },
+        { id: "nocturne-study", layout: "narrow" }
+      ];
+      const selectedWorks = selectedPlan
+        .map((entry) => {
+          const found = DATA.artworks.find((a) => a.id === entry.id);
+          return found ? { ...found, layout: entry.layout } : null;
+        })
         .filter(Boolean);
-      selectedGrid.innerHTML = selectedWorks.map((art, i) => artworkCardHTML(art, i, false, true)).join("");
+      selectedGrid.innerHTML = selectedWorks.map((art, i) => artworkCardHTML(art, i, true, true)).join("");
       bindArtworkCards(selectedGrid, selectedWorks);
     }
 

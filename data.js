@@ -19,8 +19,8 @@ window.RENRIVAL_DATA = {
   /* ==========================================================================
      CURATED ARTWORKS
      Homepage curation has ZERO duplicate images:
-     - Hero Showcase (hero: true): Cantilever Spire, Threshold of Copper & Mist, Suspended Arcology
-     - Selected Works (selected: true): Obsidian Refraction, Nocturne Horizon, Diagonal Atrium, Liminal Aperture
+     - Hero Showcase (hero: true): Liminal Aperture, Threshold of Copper & Mist, Suspended Arcology
+     - Selected Works (selected: true): Obsidian Refraction, Diagonal Atrium, Cantilever Spire, Nocturne Horizon
      - Selected Writing covers: Monolith in Slate Fog, Carbonized Form
      ========================================================================== */
   artworks: [
@@ -31,9 +31,22 @@ window.RENRIVAL_DATA = {
       ratio: "portrait",
       layout: "narrow",
       hero: true,
+      heroOrder: 2,
       image: "assets/surreal-canyon.jpg",
       description:
         "Sweeping curved concrete and oxidized copper monoliths part above a veil of pale vapor, framing a solitary passage where architectural weight dissolves into weightless fog."
+    },
+    {
+      id: "liminal-aperture",
+      title: "Liminal Aperture",
+      category: "Liminal Space",
+      ratio: "landscape",
+      layout: "wide",
+      hero: true,
+      heroOrder: 1,
+      image: "assets/liminal-aperture.jpg",
+      description:
+        "A vast honed limestone chamber pierced by an immense circular portal opening onto misty colonnades—capturing the suspended stillness between interior refuge and infinite threshold."
     },
     {
       id: "dystopian-spire",
@@ -41,31 +54,10 @@ window.RENRIVAL_DATA = {
       category: "Dystopian Futurism",
       ratio: "landscape",
       layout: "wide",
-      hero: true,
+      selected: true,
       image: "assets/dystopian-spire.jpg",
       description:
         "A monumental tiered megastructure suspended over a silent tidal basin. Weathered titanium decks and faint industrial beacons evoke an abandoned horizon of post-human scale."
-    },
-    {
-      id: "dystopian-viaduct",
-      title: "Suspended Arcology",
-      category: "Dystopian Futurism",
-      ratio: "landscape",
-      layout: "wide",
-      hero: true,
-      image: "assets/dystopian-viaduct.jpg",
-      description:
-        "An endless concrete viaduct carrying inverted terraced habitats across a flooded obsidian plain. Atmospheric mist rises from dark mirror water beneath colossal tension cables."
-    },
-    {
-      id: "brutalist-monolith",
-      title: "Monolith in Slate Fog",
-      category: "Brutalist Architecture",
-      ratio: "square",
-      layout: "narrow",
-      image: "assets/brutalist-monolith.jpg",
-      description:
-        "Staggered poured-concrete masses rise through cold drifting mist while a single recessed amber glow anchors the wet plaza below, contrasting monumental permanence with human fragility."
     },
     {
       id: "glass-refraction",
@@ -79,26 +71,26 @@ window.RENRIVAL_DATA = {
         "A vertical smoked-glass prism standing alone in a darkened exhibition void, fracturing a single overhead beam of warm champagne light into quiet caustic geometry."
     },
     {
-      id: "liminal-aperture",
-      title: "Liminal Aperture",
-      category: "Liminal Space",
-      ratio: "landscape",
-      layout: "wide",
-      selected: true,
-      image: "assets/liminal-aperture.jpg",
+      id: "brutalist-monolith",
+      title: "Monolith in Slate Fog",
+      category: "Brutalist Architecture",
+      ratio: "square",
+      layout: "narrow",
+      image: "assets/brutalist-monolith.jpg",
       description:
-        "A vast honed limestone chamber pierced by an immense circular portal opening onto misty colonnades—capturing the suspended stillness between interior refuge and infinite threshold."
+        "Staggered poured-concrete masses rise through cold drifting mist while a single recessed amber glow anchors the wet plaza below, contrasting monumental permanence with human fragility."
     },
     {
-      id: "nocturne-study",
-      title: "Nocturne Horizon",
-      category: "Light & Matter",
-      ratio: "portrait",
-      layout: "third",
-      selected: true,
-      image: "assets/nocturne-study.jpg",
+      id: "dystopian-viaduct",
+      title: "Suspended Arcology",
+      category: "Dystopian Futurism",
+      ratio: "landscape",
+      layout: "wide",
+      hero: true,
+      heroOrder: 3,
+      image: "assets/dystopian-viaduct.jpg",
       description:
-        "Dense nocturnal layers of charcoal and deep obsidian broken by a solitary streak of warm ochre—exploring the thin luminous boundary where darkness yields to dusk."
+        "An endless concrete viaduct carrying inverted terraced habitats across a flooded obsidian plain. Atmospheric mist rises from dark mirror water beneath colossal tension cables."
     },
     {
       id: "silent-monolith",
@@ -110,6 +102,17 @@ window.RENRIVAL_DATA = {
       image: "assets/silent-monolith.jpg",
       description:
         "Afternoon sunlight cuts a razor-sharp diagonal across raw board-formed concrete walls and stairways—a meditation on geometry, silence, and the fleeting choreography of daylight."
+    },
+    {
+      id: "nocturne-study",
+      title: "Nocturne Horizon",
+      category: "Light & Matter",
+      ratio: "portrait",
+      layout: "third",
+      selected: true,
+      image: "assets/nocturne-study.jpg",
+      description:
+        "Dense nocturnal layers of charcoal and deep obsidian broken by a solitary streak of warm ochre—exploring the thin luminous boundary where darkness yields to dusk."
     },
     {
       id: "echo-vessel",
