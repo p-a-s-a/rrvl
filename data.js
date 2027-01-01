@@ -25,17 +25,6 @@ window.RENRIVAL_DATA = {
      ========================================================================== */
   artworks: [
     {
-      id: "dystopian-spire",
-      title: "Cantilever Spire",
-      category: "Dystopian Futurism",
-      ratio: "landscape",
-      layout: "wide",
-      hero: true,
-      image: "assets/dystopian-spire.jpg",
-      description:
-        "A monumental tiered megastructure suspended over a silent tidal basin. Weathered titanium decks and faint industrial beacons evoke an abandoned horizon of post-human scale."
-    },
-    {
       id: "surreal-canyon",
       title: "Threshold of Copper & Mist",
       category: "Surreal Architecture",
@@ -45,6 +34,17 @@ window.RENRIVAL_DATA = {
       image: "assets/surreal-canyon.jpg",
       description:
         "Sweeping curved concrete and oxidized copper monoliths part above a veil of pale vapor, framing a solitary passage where architectural weight dissolves into weightless fog."
+    },
+    {
+      id: "dystopian-spire",
+      title: "Cantilever Spire",
+      category: "Dystopian Futurism",
+      ratio: "landscape",
+      layout: "wide",
+      hero: true,
+      image: "assets/dystopian-spire.jpg",
+      description:
+        "A monumental tiered megastructure suspended over a silent tidal basin. Weathered titanium decks and faint industrial beacons evoke an abandoned horizon of post-human scale."
     },
     {
       id: "dystopian-viaduct",
